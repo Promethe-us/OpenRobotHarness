@@ -3,7 +3,7 @@
 # OpenRobotHarness Season II（RoboColiseum）
 
 > [!IMPORTANT]
-> **本 repo 是 RoboColiseum 提交的测评代码，完整项目和 App 我们将很快开源。**
+> **本 repo 是 RoboColiseum 提交的测评代码，完整项目和 App 我们将在 2027 年前开源。**
 
 面向 **RoboColiseum Season II** 的多本体、多后端通用具身推理代理（`openrobotharness_s2`）与预执行动作编译器（`robot_compiler`）。
 

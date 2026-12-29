@@ -3,7 +3,7 @@
 # OpenRobotHarness Season II (RoboColiseum)
 
 > [!IMPORTANT]
-> **This repository contains the evaluation code submitted to RoboColiseum. The full project and App will be open-sourced soon.**
+> **This repository contains the evaluation code submitted to RoboColiseum. The full project and App will be open-sourced before 2027.**
 
 A multi-embodiment, multi-backend generalist embodied agent (`openrobotharness_s2`) and pre-execution action compiler (`robot_compiler`) for **RoboColiseum Season II**.
 
