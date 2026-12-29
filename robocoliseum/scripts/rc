@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+# RoboColiseum helper CLI; see `rc --help`. Runs with the project venv (Python 3.12).
+set -euo pipefail
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+export PYTHONPATH="${ROOT}:${ROOT}/..${PYTHONPATH:+:${PYTHONPATH}}"
+if [[ -n "${RC_PYTHON:-}" ]]; then
+  PY="${RC_PYTHON}"
+elif [[ -x "${ROOT}/.venv-fh/bin/python" ]]; then
+  PY="${ROOT}/.venv-fh/bin/python"
+elif [[ -x "${ROOT}/.venv/bin/python" ]]; then
+  PY="${ROOT}/.venv/bin/python"
+else
+  PY="python3"
+fi
+exec "${PY}" -m rc.cli "$@"

@@ -1,0 +1,53 @@
+# Freehand_1215_AutoFrame deployment configuration for RoboDojo / XPolicyLab.
+edition: Freehand_1215_AutoFrame
+method_pkg: cad
+policy_name: Freehand_1215_AutoFrame
+protocol: ws
+host: localhost
+port: null
+bench_name: null
+task_name: null
+ckpt_name: null
+env_cfg_type: null
+seed: null
+action_type: joint
+gpu_id: null
+eval_batch: false
+
+# -- FreeHand Agent / VLM settings --
+api: responses
+api_base: ""
+model: openai.gpt-6.3-astra
+reasoning_effort: xhigh
+reasoning_summary: null
+prompt_cache_key: true
+max_tokens: 32000
+stream: true
+
+# -- Episode budget & visual memory window --
+max_turns: 220
+budget_s: 7200
+nudges: 0
+max_finish_redirects: 2
+images_max: 64
+images_low: 40
+images_bytes_max: 9000000
+jpeg_quality: 90
+cell_cpu_s: 120
+cell_idle_s: 150
+cell_total_s: 1800
+
+# -- Local perception services --
+sam3_url: http://127.0.0.1:18300
+loma_url: http://127.0.0.1:18310
+romav2_url: http://127.0.0.1:18320
+cotracker_url: http://127.0.0.1:18315
+
+# -- XPolicyLab WebSocket bridge plumbing --
+request_timeout_s: 1800
+ws_ping_interval_s: 20.0
+ws_ping_timeout_s: 60.0
+poll_s: 1800.0
+rpc_slice_s: 45.0
+wrap_up_s: 30.0
+result_dir: results

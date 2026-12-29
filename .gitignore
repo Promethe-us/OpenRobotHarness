@@ -1,0 +1,23 @@
+# Python bytecode & test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# Virtual environments
+.venv/
+.venv-*/
+robocoliseum/.venv*/
+
+# Local runs, outputs, logs, and credentials
+local_run/
+outputs/
+robocoliseum/state/
+robocoliseum/runs/
+*.env
+.env*
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
